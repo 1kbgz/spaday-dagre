@@ -15,7 +15,7 @@ readme = "README.md"
 license = { text = "Apache-2.0" }
 version = "0.3.1"
 requires-python = ">=3.11"
-keywords = []
+keywords = ["spaday", "Dagre", "directed graphs", "graph layout", "graph visualization"]
 
 classifiers = [
     "Development Status :: 3 - Alpha",
