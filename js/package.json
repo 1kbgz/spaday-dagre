@@ -41,7 +41,7 @@
     "watch": "nodemon --watch src -e ts,css,html --exec \"pnpm build:debug\""
   },
   "dependencies": {
-    "@dagrejs/dagre": "3.1.4"
+    "@dagrejs/dagre": "3.1.5"
   },
   "devDependencies": {
     "@playwright/test": "^1.65.1",
